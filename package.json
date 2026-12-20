@@ -30,7 +30,7 @@
     "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "cross-env": "^10.0.0",
-    "electron": "^45.7.0",
+    "electron": "^45.8.1",
     "electron-builder": "26.18.0",
     "electron-vite": "^6.0.0",
     "eslint": "^10.17.0",
