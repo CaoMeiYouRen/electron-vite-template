@@ -10,3 +10,15 @@ pull_request_rules:
     actions:
       merge:
         method: rebase
+  - name: automatic merge for dependfix pull requests
+    conditions:
+      - check-success=Test@ubuntu-latest
+      - check-success=Test@windows-latest
+      - check-success=Test@macos-latest
+      - author~=^(.+?\+)?dependfix\[bot\]$
+      - base=master
+      - -draft
+      - label!=duplicate
+    actions:
+      merge:
+        method: rebase
