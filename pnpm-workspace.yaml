@@ -9,7 +9,11 @@ onlyBuiltDependencies:
   - electron-winstaller
   - esbuild
 overrides:
+  # minimatch/glob 暂不跨大版本 override：electron-builder 传递依赖 @electron/asar@3.4.1、dir-compare@4.2.0、rimraf@2.6.3 仍使用旧 API，待上游升级后复核
   minimatch: ^9.0.7
+  semver@^5: ^5.7.3
+  semver@^6: ^6.3.2
+  semver@^7: ^7.8.6
   handlebars: ^4.7.9
   flatted: ^3.4.2
   rollup: ^4.59.0
@@ -21,7 +25,7 @@ overrides:
   ejs: ^3.1.10
   esbuild: ^0.28.1
   ini@^1: ^1.3.6
-  tar: ^7.5.18
+  tar: ^8.0.2
   js-yaml: ^4.3.2
   fast-uri: ^3.1.6
   postcss: ^8.5.23
