@@ -26,7 +26,6 @@
   "devDependencies": {
     "@electron-toolkit/tsconfig": "^2.0.0",
     "@electron/notarize": "^3.1.2",
-    "@types/minimatch": "^3.0.5",
     "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
     "cross-env": "^10.0.0",
@@ -38,7 +37,7 @@
     "eslint-plugin-vue": "^10.13.0",
     "less": "^4.9.1",
     "sass": "^1.109.0",
-    "typescript": "^5.9.2",
+    "typescript": "6.0.3",
     "vite": "^8.4.4",
     "vue": "^3.5.48",
     "vue-tsc": "^3.4.3"
