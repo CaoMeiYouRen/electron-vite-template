@@ -2,8 +2,6 @@ allowBuilds:
   "@parcel/watcher": true
   electron-winstaller: true
   esbuild: true
-minimumReleaseAgeExclude:
-  - eslint-config-cmyr@3.0.0-beta.4
 onlyBuiltDependencies:
   - "@parcel/watcher"
   - electron-winstaller
