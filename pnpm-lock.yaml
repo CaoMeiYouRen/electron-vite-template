@@ -54,7 +54,7 @@ importers:
         version: 26.6.12
       '@vitejs/plugin-vue':
         specifier: ^6.1.2
-        version: 6.1.2(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))(vue@3.5.48(typescript@6.0.3))
+        version: 6.1.2(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))(vue@3.5.48(typescript@6.0.3))
       cross-env:
         specifier: ^10.0.0
         version: 10.1.0
@@ -66,7 +66,7 @@ importers:
         version: 26.18.0(electron-builder-squirrel-windows@26.18.0)(supports-color@7.2.0)
       electron-vite:
         specifier: ^6.0.0
-        version: 6.0.0(supports-color@7.2.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))
+        version: 6.0.0(supports-color@7.2.0)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@7.2.0)
@@ -86,8 +86,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3
       vite:
-        specifier: ^8.4.4
-        version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
+        specifier: ^8.4.5
+        version: 8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
       vue:
         specifier: ^3.5.48
         version: 3.5.48(typescript@6.0.3)
@@ -825,9 +825,6 @@ packages:
 
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
-
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
@@ -2526,8 +2523,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3270,8 +3267,6 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@rolldown/pluginutils@1.1.1': {}
-
   '@rolldown/pluginutils@1.1.2': {}
 
   '@sindresorhus/is@4.6.0': {}
@@ -3491,10 +3486,10 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.13.0':
     optional: true
 
-  '@vitejs/plugin-vue@6.1.2(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))(vue@3.5.48(typescript@6.0.3))':
+  '@vitejs/plugin-vue@6.1.2(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0))(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
+      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
       vue: 3.5.48(typescript@6.0.3)
 
   '@volar/language-core@2.4.35':
@@ -3958,7 +3953,7 @@ snapshots:
 
   electron-to-chromium@1.5.427: {}
 
-  electron-vite@6.0.0(supports-color@7.2.0)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)):
+  electron-vite@6.0.0(supports-color@7.2.0)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)):
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/plugin-transform-arrow-functions': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))
@@ -3966,7 +3961,7 @@ snapshots:
       magic-string: 1.4.3
       picocolors: 1.1.1
       rolldown: 1.2.14
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
+      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -4897,7 +4892,7 @@ snapshots:
   rolldown@1.5.1:
     dependencies:
       '@oxc-project/types': 0.163.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.5.1
       '@rolldown/binding-android-arm64': 1.5.1
@@ -5123,7 +5118,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0):
+  vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(sass@1.109.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
