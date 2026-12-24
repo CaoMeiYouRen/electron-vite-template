@@ -34,7 +34,7 @@
     "electron-vite": "^6.0.0",
     "eslint": "^10.17.0",
     "eslint-config-cmyr": "^3.0.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "less": "^4.9.1",
     "sass": "^1.109.0",
     "typescript": "6.0.3",
